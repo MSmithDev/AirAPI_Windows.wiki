@@ -46,7 +46,7 @@ public class AirAPI : MonoBehaviour
        }
     }
 
-    void update()
+    void Update()
     {
     // Get array data from memory
     QuaternionPtr = GetQuaternion();
