@@ -1,4 +1,3 @@
-# Using with Unity
 To use this DLL with unity you need to add both hidapi.dll and AirAPI_Windows.dll to your unity project.
 
 Configure both hidapi.dll and AirAPI_Windows.dll for x64
